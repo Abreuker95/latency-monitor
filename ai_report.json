@@ -1,5 +1,9 @@
 [
     {
+        "generated_at": "2026-11-28T23:15:56.880331",
+        "summary": "The network is generally stable with all monitored destinations consistently reachable and no packet loss observed throughout the day."
+    },
+    {
         "generated_at": "2026-11-28T17:18:48.832943",
         "summary": "The network generally appears stable with all monitored destinations reporting online status and zero packet loss throughout"
     },
@@ -54,9 +58,5 @@
     {
         "generated_at": "2026-11-23T23:16:04.566578",
         "summary": "The network is currently stable with all monitored destinations reporting an online status and no packet loss"
-    },
-    {
-        "generated_at": "2026-11-23T11:41:11.858152",
-        "summary": "The network is currently stable with all monitored destinations reporting online status and no packet loss. Latency to"
     }
 ]
