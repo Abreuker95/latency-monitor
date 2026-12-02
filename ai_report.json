@@ -1,5 +1,9 @@
 [
     {
+        "generated_at": "2026-12-02T00:59:49.836166",
+        "summary": "The network generally maintains connectivity to critical services like Google and 8.8.8.8 with"
+    },
+    {
         "generated_at": "2026-12-01T05:25:33.188694",
         "summary": "The network is currently stable with all monitored destinations reporting an Online status and zero packet loss. Connectivity"
     },
@@ -54,9 +58,5 @@
     {
         "generated_at": "2026-11-26T14:39:51.861133",
         "summary": "The network is generally stable with no packet loss observed across all monitored destinations. Connectivity to"
-    },
-    {
-        "generated_at": "2026-11-26T04:40:01.329762",
-        "summary": "The network generally appears stable with all monitored destinations reporting online status and no packet loss. However, consistent"
     }
 ]
