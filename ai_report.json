@@ -1,5 +1,9 @@
 [
     {
+        "generated_at": "2026-12-05T11:26:57.968031",
+        "summary": "Network telemetry analysis across multiple targets indicates stable connectivity with zero packet loss recorded during all test intervals. Latency to international destinations such as google.com and 8.8.8.8 remains consistently optimal well below ten milliseconds. Regional target sanook.com exhibits higher round-trip times averaging around fourteen to twenty-six milliseconds but maintains healthy operational status with no reported outages."
+    },
+    {
         "generated_at": "2026-12-05T02:12:54.187643",
         "summary": "Network telemetry analysis across multiple targets indicates a stable operational status with zero packet loss observed during all test intervals. Latency metrics remain well within normal thresholds for global destinations, though sanook.com exhibits consistently higher response times compared to google.com and 8.8.8.8. Overall, the monitored infrastructure is performing reliably with no active degradation or downtime reported."
     },
@@ -54,9 +58,5 @@
     {
         "generated_at": "2026-11-28T17:18:48.832943",
         "summary": "The network generally appears stable with all monitored destinations reporting online status and zero packet loss throughout"
-    },
-    {
-        "generated_at": "2026-11-28T08:45:05.605809",
-        "summary": "The network generally appears stable with all monitored destinations consistently reachable and experiencing no packet loss. Latency and"
     }
 ]
