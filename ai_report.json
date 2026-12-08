@@ -1,5 +1,9 @@
 [
     {
+        "generated_at": "2026-12-08T21:41:39.859133",
+        "summary": "Network telemetry data collected across multiple timestamps indicates a stable and operational infrastructure with all target endpoints currently reporting an online status. Zero packet loss was recorded across all test iterations, demonstrating reliable end-to-end connectivity to both domestic and international destinations. While latency to sanook.com remains elevated compared to Google resources, the overall performance metrics remain well within acceptable operational thresholds."
+    },
+    {
         "generated_at": "2026-12-08T09:33:50.240287",
         "summary": "Analysis of the provided telemetry data indicates that all target endpoints, including google.com, 8.8.8.8, and sanook.com, are currently maintaining a stable online status with zero packet loss across all recorded timestamps. While standard external destinations exhibit optimal response times under five milliseconds, sanook.com demonstrates consistently elevated latency peaking near 21.1 milliseconds. Overall, the core network paths are healthy and operating within acceptable performance parameters despite the regional latency variance on the third-party endpoint."
     },
@@ -54,9 +58,5 @@
     {
         "generated_at": "2026-12-02T22:36:16.251301",
         "summary": "Network telemetry analysis across two observation windows indicates stable overall connectivity with all monitored targets reporting an online status and zero packet loss. Response times and latency metrics remain within normal operational parameters for both domestic and international destinations. No anomalies, degradation, or performance bottlenecks were detected during the evaluated timeframes."
-    },
-    {
-        "generated_at": "2026-12-02T00:59:49.836166",
-        "summary": "The network generally maintains connectivity to critical services like Google and 8.8.8.8 with"
     }
 ]
