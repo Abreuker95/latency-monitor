@@ -3761,3 +3761,6 @@ Timestamp,Target,Latency_ms,PacketLoss_pct,Jitter_ms,Status
 2026-12-17T02:57:38.383963,google.com,8,0,1.4,Online
 2026-12-17T02:57:39.420973,8.8.8.8,7,0,0.4,Online
 2026-12-17T02:57:41.572058,sanook.com,230,0,1.8,Online
+2026-12-17T09:21:22.400591,google.com,8,0,1.8,Online
+2026-12-17T09:21:23.432723,8.8.8.8,6,0,1.0,Online
+2026-12-17T09:21:25.763070,sanook.com,266,0,30.2,Online
