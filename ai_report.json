@@ -1,5 +1,9 @@
 [
     {
+        "generated_at": "2026-12-17T16:13:19.043804",
+        "summary": "Gemini API returned error: 503"
+    },
+    {
         "generated_at": "2026-12-17T09:21:27.097099",
         "summary": "Analysis of the network telemetry data indicates that all target destinations including google.com, 8.8.8.8, and sanook.com maintained a consistent online status with zero packet loss across all recorded intervals. While latency and packet hop counts for global endpoints remained exceptionally stable, periodic latency spikes were observed on sanook.com, peaking at 30.2 milliseconds during the 09:21 UTC check on December 17. Overall, the network infrastructure is operating within acceptable health parameters, though regional routing performance to sanook.com warrants ongoing latency monitoring."
     },
@@ -54,9 +58,5 @@
     {
         "generated_at": "2026-12-09T21:58:21.743133",
         "summary": "A review of the provided network telemetry data indicates that all monitored targets, including google.com, 8.8.8.8, and sanook.com, maintained a stable online status with zero packet loss across both morning and evening test intervals. Latency metrics remained generally nominal, though sanook.com exhibited a notable increase in round-trip time from 5.2 milliseconds to 13.8 milliseconds during the later time stamp. Overall, the network infrastructure is operating normally without any critical outages or connectivity failures detected."
-    },
-    {
-        "generated_at": "2026-12-09T06:21:00.017477",
-        "summary": "Network telemetry analysis across multiple timestamps indicates a stable and healthy infrastructure with all monitored endpoints responding with zero packet loss. Target destinations including google.com, 8.8.8.8, and sanook.com consistently report an Online status despite expected variations in latency based on geographic routing. Overall performance metrics confirm no active degradation or availability issues requiring NOC intervention."
     }
 ]
