@@ -1,5 +1,9 @@
 [
     {
+        "generated_at": "2026-12-18T00:08:10.014413",
+        "summary": "Analysis of the telemetry data indicates that overall network connectivity remains stable with all monitored targets reporting an Online status and zero packet loss across the observed timeframe. However, latency metrics reveal a distinct performance discrepancy where domestic or regional routing to sanook.com experiences significantly elevated round-trip times, peaking at 30.2 milliseconds, compared to international destinations like google.com and 8.8.8.8 which maintain optimal latency below 4 milliseconds. While there are no hard link failures or outages requiring immediate incident escalation, the localized latency degradation on the sanook.com endpoint warrants ongoing monitoring by the tier-two engineering team."
+    },
+    {
         "generated_at": "2026-12-17T20:54:06.599923",
         "summary": "The network telemetry data indicates a stable operational status with all target destinations consistently reporting an online state and zero packet loss across the monitored timeframe. Latency metrics for core IPs such as google.com and 8.8.8.8 remain exceptionally low and steady, typically ranging between one and three milliseconds. While regional destination sanook.com exhibits higher baseline round-trip times up to thirty milliseconds due to geographical routing distance, it continues to perform within normal acceptance parameters without inducing link degradation."
     },
@@ -54,9 +58,5 @@
     {
         "generated_at": "2026-12-11T04:04:18.145295",
         "summary": "Analysis of the provided telemetry data indicates that the monitored network endpoints, including google.com, 8.8.8.8, and sanook.com, are operating in a stable online status with zero packet loss across all recorded checks. Response times and latency metrics remain well within normal operational thresholds, showing consistent performance during both the December 10 and December 11 polling windows. Overall, the network health is optimal, requiring no immediate NOC intervention or remediation."
-    },
-    {
-        "generated_at": "2026-12-10T10:14:06.355264",
-        "summary": "Network telemetry analysis reveals stable connectivity across all monitored endpoints including google.com, 8.8.8.8, and sanook.com with zero packet loss recorded during the assessment periods. Latency metrics remain consistently within acceptable operational thresholds, with minor regional variations expected between domestic and international targets. Overall network health is currently rated as optimal with all tested services reporting an online status."
     }
 ]
