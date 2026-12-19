@@ -1,26 +1,26 @@
 [
     {
         "target": "google.com",
-        "latency_ms": 26,
+        "latency_ms": 6,
         "packet_loss_pct": 0,
-        "jitter_ms": 4.6,
+        "jitter_ms": 0.6,
         "status": "Online",
-        "timestamp": "2026-12-19T13:46:59.720744"
+        "timestamp": "2026-12-19T18:01:11.065897"
     },
     {
         "target": "8.8.8.8",
-        "latency_ms": 18,
+        "latency_ms": 5,
         "packet_loss_pct": 0,
-        "jitter_ms": 4.4,
+        "jitter_ms": 0.7,
         "status": "Online",
-        "timestamp": "2026-12-19T13:47:00.808932"
+        "timestamp": "2026-12-19T18:01:12.091872"
     },
     {
         "target": "sanook.com",
-        "latency_ms": 370,
+        "latency_ms": 254,
         "packet_loss_pct": 0,
-        "jitter_ms": 156.0,
+        "jitter_ms": 7.1,
         "status": "Online",
-        "timestamp": "2026-12-19T13:47:03.659424"
+        "timestamp": "2026-12-19T18:01:14.362020"
     }
 ]
