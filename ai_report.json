@@ -1,5 +1,9 @@
 [
     {
+        "generated_at": "2026-12-20T20:24:35.988978",
+        "summary": "Analysis of the provided network telemetry data indicates that all monitored targets, including google.com, 8.8.8.8, and sanook.com, maintained a stable online status with zero packet loss across all recorded intervals. Latency and jitter metrics for global endpoints remained consistently nominal, while regional access to sanook.com exhibited higher baseline latency scaling up to 14.2 milliseconds without impacting overall service availability. Overall, the network infrastructure is operating in a healthy state with no active degradations or anomalies requiring immediate NOC intervention."
+    },
+    {
         "generated_at": "2026-12-20T16:43:25.761509",
         "summary": "Analysis of the telemetry data from December 19 to December 20 indicates that the monitored network is in a healthy and stable operational state. All evaluated targets, including google.com, 8.8.8.8, and sanook.com, maintained a consistent Online status with zero packet loss across all recorded intervals. While latency and hop counts for sanook.com are notably higher than the Google destinations, these metrics remain within expected baseline parameters for regional routing and do not indicate a network fault."
     },
@@ -54,9 +58,5 @@
     {
         "generated_at": "2026-12-18T00:08:10.014413",
         "summary": "Analysis of the telemetry data indicates that overall network connectivity remains stable with all monitored targets reporting an Online status and zero packet loss across the observed timeframe. However, latency metrics reveal a distinct performance discrepancy where domestic or regional routing to sanook.com experiences significantly elevated round-trip times, peaking at 30.2 milliseconds, compared to international destinations like google.com and 8.8.8.8 which maintain optimal latency below 4 milliseconds. While there are no hard link failures or outages requiring immediate incident escalation, the localized latency degradation on the sanook.com endpoint warrants ongoing monitoring by the tier-two engineering team."
-    },
-    {
-        "generated_at": "2026-12-17T20:54:06.599923",
-        "summary": "The network telemetry data indicates a stable operational status with all target destinations consistently reporting an online state and zero packet loss across the monitored timeframe. Latency metrics for core IPs such as google.com and 8.8.8.8 remain exceptionally low and steady, typically ranging between one and three milliseconds. While regional destination sanook.com exhibits higher baseline round-trip times up to thirty milliseconds due to geographical routing distance, it continues to perform within normal acceptance parameters without inducing link degradation."
     }
 ]
