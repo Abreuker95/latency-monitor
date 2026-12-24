@@ -1,5 +1,9 @@
 [
     {
+        "generated_at": "2026-12-24T21:47:25.214415",
+        "summary": "Gemini API returned error: 503"
+    },
+    {
         "generated_at": "2026-12-24T16:04:35.236517",
         "summary": "The network telemetry data indicates a healthy operational state with all target endpoints currently reporting an online status and zero packet loss across all recorded intervals. Latency and response times for international targets like google.com and 8.8.8.8 remain exceptionally low, while regional access to sanook.com exhibits expectedly higher yet stable response metrics. Overall, there are no anomalies, performance degradation, or connectivity disruptions observed during the monitoring period."
     },
@@ -54,9 +58,5 @@
     {
         "generated_at": "2026-12-21T00:06:38.510859",
         "summary": "The network telemetry data indicates that targets google.com, 8.8.8.8, and sanook.com remained consistently online with zero packet loss across all recorded intervals spanning from December 20 to December 21, 2026. While latency and hop counts for google.com and 8.8.8.8 remained exceptionally low and stable, sanook.com exhibited significantly higher latency and routing hops, though performance stayed within acceptable operational thresholds. Overall, the monitored infrastructure demonstrates healthy, stable connectivity with no active outages or degradation events requiring immediate intervention."
-    },
-    {
-        "generated_at": "2026-12-20T20:24:35.988978",
-        "summary": "Analysis of the provided network telemetry data indicates that all monitored targets, including google.com, 8.8.8.8, and sanook.com, maintained a stable online status with zero packet loss across all recorded intervals. Latency and jitter metrics for global endpoints remained consistently nominal, while regional access to sanook.com exhibited higher baseline latency scaling up to 14.2 milliseconds without impacting overall service availability. Overall, the network infrastructure is operating in a healthy state with no active degradations or anomalies requiring immediate NOC intervention."
     }
 ]
